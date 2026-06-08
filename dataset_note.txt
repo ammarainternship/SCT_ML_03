@@ -1,0 +1,2 @@
+Download the Dogs vs Cats dataset from Kaggle and place it in this project folder.
+The dataset is not included in this ZIP.
